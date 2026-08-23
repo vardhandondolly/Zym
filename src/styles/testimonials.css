@@ -1,0 +1,97 @@
+.testimonial {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 3rem 1.8rem;
+}
+
+.testimonial__stars {
+  display: flex;
+  justify-content: center;
+  gap: 0.3rem;
+  color: var(--color-accent-2);
+  margin-bottom: 1.4rem;
+  font-size: 1.1rem;
+}
+
+.testimonial__text {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 3vw, 1.75rem);
+  color: var(--color-text);
+  line-height: 1.35;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.testimonial__author {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.testimonial__author img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial__author h3 {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: none;
+  color: var(--color-text);
+}
+
+.testimonial__author p {
+  font-size: 0.8rem;
+  color: var(--color-text-faint);
+}
+
+.testimonial__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4rem;
+  margin-top: 2.2rem;
+}
+
+.testimonial__controls > button {
+  color: var(--color-text-muted);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+.testimonial__controls > button:hover {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+
+.testimonial__dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.testimonial__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: background 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.testimonial__dot.is-active {
+  background: var(--color-accent);
+  transform: scale(1.3);
+}

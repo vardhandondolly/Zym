@@ -1,0 +1,88 @@
+.bmi__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.bmi__form {
+  margin-top: 2rem;
+  max-width: 420px;
+}
+
+.bmi__form-actions {
+  display: flex;
+  gap: 0.9rem;
+}
+
+.bmi__form-actions .btn {
+  width: auto;
+  flex: 1;
+}
+
+.bmi__result-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 2.6rem 2rem;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.bmi__value {
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  line-height: 1;
+  margin-top: 0.4rem;
+}
+
+.bmi__category {
+  font-weight: 700;
+  margin-top: 0.4rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.95rem;
+}
+
+.bmi__range-track {
+  position: relative;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4dabf7, #3ee06a, #ffb020, #ff4d2d);
+}
+
+.bmi__range-marker {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 3px solid var(--color-bg);
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.4);
+  transition: left 0.5s var(--ease);
+}
+
+.bmi__range-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.7rem;
+  font-size: 0.68rem;
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.bmi__placeholder p {
+  font-size: 0.95rem;
+}
+
+@media (min-width: 900px) {
+  .bmi__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}

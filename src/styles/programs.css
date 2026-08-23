@@ -1,0 +1,115 @@
+.chip {
+  padding: 0.55rem 1.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text-muted);
+  transition: all 0.3s var(--ease);
+}
+
+.chip:hover {
+  border-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.chip--active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #0a0a0b;
+}
+
+.programs__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-bottom: 2.8rem;
+}
+
+.programs__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+.program-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform 0.45s var(--ease), border-color 0.45s var(--ease);
+}
+
+.program-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 77, 45, 0.4);
+}
+
+.program-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.program-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.program-card:hover .program-card__media img {
+  transform: scale(1.08);
+}
+
+.program-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 10, 11, 0) 30%, rgba(10, 10, 11, 0.85) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 1.4rem;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+}
+
+.program-card:hover .program-card__overlay {
+  opacity: 1;
+}
+
+.program-card__body {
+  padding: 1.6rem;
+}
+
+.program-card__meta {
+  display: flex;
+  gap: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--color-accent-2);
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+
+.program-card__body h3 {
+  margin-bottom: 0.5rem;
+}
+
+.program-card__body p {
+  font-size: 0.9rem;
+}
+
+@media (min-width: 700px) {
+  .programs__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .programs__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

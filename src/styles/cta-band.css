@@ -1,0 +1,29 @@
+.cta-band {
+  position: relative;
+  padding: 6rem 0;
+  overflow: hidden;
+}
+
+.cta-band__bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.cta-band__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 10, 11, 0.88), rgba(10, 10, 11, 0.94));
+}
+
+.cta-band__content {
+  position: relative;
+  text-align: center;
+  max-width: 640px;
+}
+
+.cta-band__content p {
+  margin: 1.2rem auto 2rem;
+  max-width: 460px;
+}

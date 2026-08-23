@@ -1,0 +1,48 @@
+import { images } from "./images";
+
+export const trainers = [
+  {
+    id: "alex",
+    name: "Alex Carter",
+    role: "Strength Coach",
+    image: images.trainers.alex,
+    experience: "8 yrs experience",
+    bio: "Alex specializes in powerlifting mechanics and progressive overload systems, helping members build raw, durable strength.",
+    certifications: ["NSCA-CSCS", "USAW Level 1", "First Aid & CPR"],
+    philosophy: "Strength is built one honest rep at a time — technique before ego, always.",
+    socials: { instagram: "#", twitter: "#", linkedin: "#" },
+  },
+  {
+    id: "sarah",
+    name: "Sarah Wilson",
+    role: "Fitness Coach",
+    image: images.trainers.sarah,
+    experience: "6 yrs experience",
+    bio: "Sarah blends conditioning and mobility work to keep members moving well and training consistently for the long run.",
+    certifications: ["ACE-CPT", "Mobility Specialist", "Group Fitness Instructor"],
+    philosophy: "Consistency beats intensity — show up, move well, and the results follow.",
+    socials: { instagram: "#", twitter: "#", linkedin: "#" },
+  },
+  {
+    id: "mike",
+    name: "Mike Johnson",
+    role: "Personal Trainer",
+    image: images.trainers.mike,
+    experience: "10 yrs experience",
+    bio: "Mike has coached everyone from first-time gym-goers to competitive athletes, building custom plans for every goal.",
+    certifications: ["NASM-CPT", "Precision Nutrition L1", "TRX Certified"],
+    philosophy: "Every program should fit the person — not the other way around.",
+    socials: { instagram: "#", twitter: "#", linkedin: "#" },
+  },
+  {
+    id: "emma",
+    name: "Emma Davis",
+    role: "Nutrition & Fitness Coach",
+    image: images.trainers.emma,
+    experience: "7 yrs experience",
+    bio: "Emma pairs training programs with sustainable nutrition guidance so results actually stick outside the gym.",
+    certifications: ["ISSA-CPT", "Certified Nutrition Coach", "Kettlebell Specialist"],
+    philosophy: "Fitness is a lifestyle, not a sprint — build habits you can keep.",
+    socials: { instagram: "#", twitter: "#", linkedin: "#" },
+  },
+];
